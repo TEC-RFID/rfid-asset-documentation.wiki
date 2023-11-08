@@ -4,4 +4,4 @@
 
 [User Guides](https://github.com/TEC-RFID/rfid-asset-documentation/blob/main/users/README.md)
 
-[API / Developer Guides](https://github.com/TEC-RFID/rfid-asset-documentation/blob/main/api/README.md)
+[API / Developer Guides](https://github.com/TEC-RFID/rfid-asset-documentation/wiki/API-Documentation)
