@@ -88,4 +88,4 @@ Under development: watch this space.
 
 ### API Key
 
-For API documentation, [click here](https://github.com/TEC-RFID/rfid-asset-documentation/blob/main/api/README.md). 
+For API documentation, [click here](https://github.com/TEC-RFID/rfid-asset-documentation/wiki/API-Documentation). 
